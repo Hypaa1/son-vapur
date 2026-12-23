@@ -1,18 +1,20 @@
 {
- "kod": 16,
- "ad": "1.6",
+ "kod": 17,
+ "ad": "1.7",
  "yenilik": [
+  "Alışverişin yeni adı: Vapur Pazarı",
+  "Mağaza sayfası (yakında açılacak)",
   "Uçak ve helikopter düşmesi düzeldi",
   "Vapurda yeni ana menü",
   "Kilitli bölümleri de gösteren bölüm ekranı",
-  "Mağaza, Karakterim ve Ayarlar sayfaları",
-  "Ödüllü başarılar"
+  "Mağaza, Karakterim ve Ayarlar sayfaları"
  ],
  "yenilik_en": [
+  "Trading is now at the Ferry Market",
+  "Shop page (opening soon)",
   "Fixed plane and helicopter crashes",
   "New main menu on the ferry",
   "Chapter screen that shows locked chapters too",
-  "Shop, Character and Settings pages",
-  "Achievements with rewards"
+  "Shop, Character and Settings pages"
  ]
 }
