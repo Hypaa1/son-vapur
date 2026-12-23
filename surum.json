@@ -1,13 +1,15 @@
 {
- "kod": 20,
- "ad": "1.10",
+ "kod": 21,
+ "ad": "1.11",
  "yenilik": [
-  "Ayarlar, Grafik içinde Hız testi",
-  "Test telefonuna en uygun grafiği seçer"
+  "Ekrandaki yazılar küçüldü ve karakteri kapatmıyor",
+  "Yazıya dokununca hemen kapanır",
+  "Ayarlar, Grafik içinde Hız testi"
  ],
  "yenilik_en": [
-  "Speed test in Settings, Graphics",
-  "It picks the best graphics for your phone"
+  "On-screen messages are smaller and no longer cover you",
+  "Tap a message to close it",
+  "Speed test in Settings, Graphics"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/754da7d0bf81206716fb84ef8adf2966b6c8e7bd/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/e2e8375fd5b7d202c0d7f15acd2f2a989ad6bf44/Son-Vapur.apk"
 }
