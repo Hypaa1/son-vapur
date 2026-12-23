@@ -1,17 +1,17 @@
 {
- "kod": 23,
- "ad": "1.13",
+ "kod": 24,
+ "ad": "1.14",
  "yenilik": [
-  "Simgeli yeni düğmeler",
-  "Yenilenen çanta: fiyatlar, ne işe yaradığı, Kullan düğmesi",
-  "Çanta dolunca eşya değiştirme ekranı",
-  "Zayıf telefonlarda daha da hızlı"
+  "Zombiler sendeler, devrilerek düşer, yaralanır",
+  "Yakın dövüşte savurma izi",
+  "Dağınık sokaklar ve uçuşan kâğıtlar",
+  "Bölümlere yumuşak geçiş"
  ],
  "yenilik_en": [
-  "New buttons with icons",
-  "New bag: prices, what items are for, Use button",
-  "Swap screen when your bag is full",
-  "Even faster on weak phones"
+  "Zombies stagger, fall over and show wounds",
+  "Swing trail in melee",
+  "Messy streets and flying paper",
+  "Smooth transitions into chapters"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/d2c759daaf53f2cd0c69f74961e8d9604aa82623/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/cb73d1be798519530eb4ffcf2c28a7135b57c27a/Son-Vapur.apk"
 }
