@@ -1,17 +1,13 @@
 {
- "kod": 19,
- "ad": "1.9",
+ "kod": 20,
+ "ad": "1.10",
  "yenilik": [
-  "Giriş seviyesi telefonlarda daha hızlı",
-  "Otomatik kayıt yedeği ve kayıt kodu",
-  "Bölüm yarım kalırsa eşyaların geri verilir",
-  "Hata raporu ve çökme koruması"
+  "Ayarlar, Grafik içinde Hız testi",
+  "Test telefonuna en uygun grafiği seçer"
  ],
  "yenilik_en": [
-  "Faster on entry-level phones",
-  "Automatic save backups and save code",
-  "Your items return if a chapter is cut short",
-  "Error report and crash protection"
+  "Speed test in Settings, Graphics",
+  "It picks the best graphics for your phone"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/f7efa97700e626d1324beea280876b3507f14924/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/754da7d0bf81206716fb84ef8adf2966b6c8e7bd/Son-Vapur.apk"
 }
