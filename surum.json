@@ -1,15 +1,13 @@
 {
- "kod": 25,
- "ad": "1.15",
+ "kod": 26,
+ "ad": "1.16",
  "yenilik": [
-  "Dinçlik: dinç girersen +15 can, uzun nefes ve %25 fazla para",
-  "Vapurda yemek ye ya da kestir",
-  "Yorgunken de oynayabilirsin, bekleme yok"
+  "Ara düğmesi artık özel gücün üstüne binmiyor",
+  "Küçük ekranda yazı düzeltmeleri"
  ],
  "yenilik_en": [
-  "Energy: start rested for +15 health, more stamina and 25% more money",
-  "Eat or nap on the ferry",
-  "You can still play when tired, no waiting"
+  "Search button no longer overlaps your special power",
+  "Text fixes for small screens"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/30456ee6eca40383f4eb5d48cfbf46ef25f22730/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/ebe99166b51bd6b7b942ac01b6ac449821522d00/Son-Vapur.apk"
 }
