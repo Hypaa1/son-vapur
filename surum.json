@@ -1,20 +1,19 @@
 {
- "kod": 17,
- "ad": "1.7",
+ "kod": 18,
+ "ad": "1.8",
  "yenilik": [
-  "Alışverişin yeni adı: Vapur Pazarı",
-  "Mağaza sayfası (yakında açılacak)",
-  "Uçak ve helikopter düşmesi düzeldi",
-  "Vapurda yeni ana menü",
-  "Kilitli bölümleri de gösteren bölüm ekranı",
-  "Mağaza, Karakterim ve Ayarlar sayfaları"
+  "Kapsamlı ayarlar: grafik, ses, kontrol, zorluk",
+  "Oyun daha hızlı, daha az bellek",
+  "Düğme boyutu, solak düzeni, titreşim",
+  "Otomatik arama ve hız göstergesi",
+  "Ana ekranda dil düğmesi"
  ],
  "yenilik_en": [
-  "Trading is now at the Ferry Market",
-  "Shop page (opening soon)",
-  "Fixed plane and helicopter crashes",
-  "New main menu on the ferry",
-  "Chapter screen that shows locked chapters too",
-  "Shop, Character and Settings pages"
- ]
+  "Full settings: graphics, sound, controls, difficulty",
+  "Faster game, less memory",
+  "Button size, left-handed layout, vibration",
+  "Auto search and speed meter",
+  "Language button on the home screen"
+ ],
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/d623c3184fbf545a00cf06c91c50a82909a5edd9/Son-Vapur.apk"
 }
