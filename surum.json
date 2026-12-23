@@ -1,17 +1,15 @@
 {
- "kod": 24,
- "ad": "1.14",
+ "kod": 25,
+ "ad": "1.15",
  "yenilik": [
-  "Zombiler sendeler, devrilerek düşer, yaralanır",
-  "Yakın dövüşte savurma izi",
-  "Dağınık sokaklar ve uçuşan kâğıtlar",
-  "Bölümlere yumuşak geçiş"
+  "Dinçlik: dinç girersen +15 can, uzun nefes ve %25 fazla para",
+  "Vapurda yemek ye ya da kestir",
+  "Yorgunken de oynayabilirsin, bekleme yok"
  ],
  "yenilik_en": [
-  "Zombies stagger, fall over and show wounds",
-  "Swing trail in melee",
-  "Messy streets and flying paper",
-  "Smooth transitions into chapters"
+  "Energy: start rested for +15 health, more stamina and 25% more money",
+  "Eat or nap on the ferry",
+  "You can still play when tired, no waiting"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/cb73d1be798519530eb4ffcf2c28a7135b57c27a/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/30456ee6eca40383f4eb5d48cfbf46ef25f22730/Son-Vapur.apk"
 }
