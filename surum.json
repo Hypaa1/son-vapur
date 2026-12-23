@@ -1,19 +1,17 @@
 {
- "kod": 18,
- "ad": "1.8",
+ "kod": 19,
+ "ad": "1.9",
  "yenilik": [
-  "Kapsamlı ayarlar: grafik, ses, kontrol, zorluk",
-  "Oyun daha hızlı, daha az bellek",
-  "Düğme boyutu, solak düzeni, titreşim",
-  "Otomatik arama ve hız göstergesi",
-  "Ana ekranda dil düğmesi"
+  "Giriş seviyesi telefonlarda daha hızlı",
+  "Otomatik kayıt yedeği ve kayıt kodu",
+  "Bölüm yarım kalırsa eşyaların geri verilir",
+  "Hata raporu ve çökme koruması"
  ],
  "yenilik_en": [
-  "Full settings: graphics, sound, controls, difficulty",
-  "Faster game, less memory",
-  "Button size, left-handed layout, vibration",
-  "Auto search and speed meter",
-  "Language button on the home screen"
+  "Faster on entry-level phones",
+  "Automatic save backups and save code",
+  "Your items return if a chapter is cut short",
+  "Error report and crash protection"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/d623c3184fbf545a00cf06c91c50a82909a5edd9/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/f7efa97700e626d1324beea280876b3507f14924/Son-Vapur.apk"
 }
