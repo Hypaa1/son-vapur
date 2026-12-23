@@ -1,13 +1,11 @@
 {
- "kod": 26,
- "ad": "1.16",
+ "kod": 27,
+ "ad": "1.17",
  "yenilik": [
-  "Ara düğmesi artık özel gücün üstüne binmiyor",
-  "Küçük ekranda yazı düzeltmeleri"
+  "Açılışta Erbul Games logosu"
  ],
  "yenilik_en": [
-  "Search button no longer overlaps your special power",
-  "Text fixes for small screens"
+  "Erbul Games logo on the opening screen"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/ebe99166b51bd6b7b942ac01b6ac449821522d00/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/6a45a6c7d4dc9311aa7f9629bf0f35d6c08e7640/Son-Vapur.apk"
 }
