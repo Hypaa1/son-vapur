@@ -1,3 +1,20 @@
-{ "kod": 13, "ad": "1.3",
-  "yenilik": ["Yeni başlayanlar için eğitim", "Dikey ve yatay oynanış, sade ekran", "Yolu gösteren sarı ok", "Bölümlere süre sınırı", "Beşiktaş ve Kadıköy'e stat", "İngilizce dil seçeneği"],
-  "yenilik_en": ["Tutorial for new players", "Portrait and landscape play, cleaner screen", "A yellow arrow that shows the way", "Time limit for chapters", "Stadiums in Beşiktaş and Kadıköy", "English language option"] }
+{
+ "kod": 14,
+ "ad": "1.4",
+ "yenilik": [
+  "Türkçe ve İngilizce düğmesi düzeldi",
+  "Yeni başlayanlar için eğitim",
+  "Dikey ve yatay oynanış, sade ekran",
+  "Yolu gösteren sarı ok",
+  "Bölümlere süre sınırı",
+  "Beşiktaş ve Kadıköy'e stat"
+ ],
+ "yenilik_en": [
+  "Fixed the language button",
+  "Tutorial for new players",
+  "Portrait and landscape play, cleaner screen",
+  "A yellow arrow that shows the way",
+  "Time limit for chapters",
+  "Stadiums in Beşiktaş and Kadıköy"
+ ]
+}
