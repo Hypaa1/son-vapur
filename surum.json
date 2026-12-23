@@ -1,15 +1,17 @@
 {
- "kod": 22,
- "ad": "1.12",
+ "kod": 23,
+ "ad": "1.13",
  "yenilik": [
-  "Zayıf Android telefonlar için yeni hızlı çizim",
-  "Bölümler daha çabuk açılır",
-  "Ekrandaki yazılar küçüldü, dokununca kapanır"
+  "Simgeli yeni düğmeler",
+  "Yenilenen çanta: fiyatlar, ne işe yaradığı, Kullan düğmesi",
+  "Çanta dolunca eşya değiştirme ekranı",
+  "Zayıf telefonlarda daha da hızlı"
  ],
  "yenilik_en": [
-  "New fast drawing for weak Android phones",
-  "Chapters open faster",
-  "On-screen messages are smaller and close on tap"
+  "New buttons with icons",
+  "New bag: prices, what items are for, Use button",
+  "Swap screen when your bag is full",
+  "Even faster on weak phones"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/048d0fb35e6c17ef3b080d83380dacadebea0464/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/d2c759daaf53f2cd0c69f74961e8d9604aa82623/Son-Vapur.apk"
 }
