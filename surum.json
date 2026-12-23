@@ -1,18 +1,18 @@
 {
- "kod": 15,
- "ad": "1.5",
+ "kod": 16,
+ "ad": "1.6",
  "yenilik": [
+  "Uçak ve helikopter düşmesi düzeldi",
   "Vapurda yeni ana menü",
   "Kilitli bölümleri de gösteren bölüm ekranı",
   "Mağaza, Karakterim ve Ayarlar sayfaları",
-  "Ödüllü başarılar",
-  "Türkçe ve İngilizce düğmesi düzeldi"
+  "Ödüllü başarılar"
  ],
  "yenilik_en": [
+  "Fixed plane and helicopter crashes",
   "New main menu on the ferry",
   "Chapter screen that shows locked chapters too",
   "Shop, Character and Settings pages",
-  "Achievements with rewards",
-  "Fixed the language button"
+  "Achievements with rewards"
  ]
 }
