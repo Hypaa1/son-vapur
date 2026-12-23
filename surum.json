@@ -1,20 +1,18 @@
 {
- "kod": 14,
- "ad": "1.4",
+ "kod": 15,
+ "ad": "1.5",
  "yenilik": [
-  "Türkçe ve İngilizce düğmesi düzeldi",
-  "Yeni başlayanlar için eğitim",
-  "Dikey ve yatay oynanış, sade ekran",
-  "Yolu gösteren sarı ok",
-  "Bölümlere süre sınırı",
-  "Beşiktaş ve Kadıköy'e stat"
+  "Vapurda yeni ana menü",
+  "Kilitli bölümleri de gösteren bölüm ekranı",
+  "Mağaza, Karakterim ve Ayarlar sayfaları",
+  "Ödüllü başarılar",
+  "Türkçe ve İngilizce düğmesi düzeldi"
  ],
  "yenilik_en": [
-  "Fixed the language button",
-  "Tutorial for new players",
-  "Portrait and landscape play, cleaner screen",
-  "A yellow arrow that shows the way",
-  "Time limit for chapters",
-  "Stadiums in Beşiktaş and Kadıköy"
+  "New main menu on the ferry",
+  "Chapter screen that shows locked chapters too",
+  "Shop, Character and Settings pages",
+  "Achievements with rewards",
+  "Fixed the language button"
  ]
 }
