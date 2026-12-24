@@ -1,17 +1,19 @@
 {
- "kod": 28,
- "ad": "1.18",
+ "kod": 29,
+ "ad": "1.19",
  "yenilik": [
-  "Yürü ve Vur için yeni simgeli kumandalar",
-  "Vur düğmesinde silahın ve kalan mermin görünür",
-  "Kadıköy, Büyükada ve Beykoz daha dengeli",
-  "Eski polis: silah hasarı +%15"
+  "Zombiler artık duvarın arkasından vuramıyor",
+  "Tabanca, pompalı ve taramalı biraz daha güçlü",
+  "Düğmeler küçük ekranlarda birbirine binmiyor",
+  "Bölümden çıkarken ne kaybedeceğin gösteriliyor",
+  "Kayıt yapılamazsa oyun seni uyarıyor"
  ],
  "yenilik_en": [
-  "New move and attack controls with icons",
-  "The attack button shows your weapon and ammo",
-  "Kadıköy, Büyükada and Beykoz are better balanced",
-  "Ex-cop: gun damage +15%"
+  "Zombies can no longer hit you through walls",
+  "Pistol, shotgun and automatic hit a bit harder",
+  "Buttons no longer overlap on small screens",
+  "Leaving a chapter now shows what you would lose",
+  "The game warns you if it can't save"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/75425f42214783d14bffb20fa56bfca7153a15f7/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/6d2e6fe6385ba8671daf8d71af5689efaa584bd5/Son-Vapur.apk"
 }
