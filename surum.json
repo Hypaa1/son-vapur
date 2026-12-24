@@ -1,11 +1,17 @@
 {
- "kod": 27,
- "ad": "1.17",
+ "kod": 28,
+ "ad": "1.18",
  "yenilik": [
-  "Açılışta Erbul Games logosu"
+  "Yürü ve Vur için yeni simgeli kumandalar",
+  "Vur düğmesinde silahın ve kalan mermin görünür",
+  "Kadıköy, Büyükada ve Beykoz daha dengeli",
+  "Eski polis: silah hasarı +%15"
  ],
  "yenilik_en": [
-  "Erbul Games logo on the opening screen"
+  "New move and attack controls with icons",
+  "The attack button shows your weapon and ammo",
+  "Kadıköy, Büyükada and Beykoz are better balanced",
+  "Ex-cop: gun damage +15%"
  ],
- "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/6a45a6c7d4dc9311aa7f9629bf0f35d6c08e7640/Son-Vapur.apk"
+ "dosya": "https://raw.githubusercontent.com/Hypaa1/son-vapur/75425f42214783d14bffb20fa56bfca7153a15f7/Son-Vapur.apk"
 }
